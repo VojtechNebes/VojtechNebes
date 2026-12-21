@@ -1,4 +1,4 @@
-I’m a junior software developer primarily focused on Python, with an interest in computer vision and data processing. I also have experience with full-stack web development using HTML, CSS, JavaScript, TailwindCSS, and a litte bit of SvelteKit, as well as building backend APIs with FastAPI. I love competing in hackathons, enjoy working on practical, performance-oriented solutions and am open to learning new technologies.
+I’m a software developer primarily focused on Python, with an interest in computer vision and data processing. I also have experience with full-stack web development using HTML, CSS, JavaScript, TailwindCSS, and a litte bit of SvelteKit, as well as building backend APIs with FastAPI. I love competing in hackathons, enjoy working on practical, performance-oriented solutions and am open to learning new technologies.
 
 ### I know how to work with:
 
